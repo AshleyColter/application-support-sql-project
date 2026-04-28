@@ -62,4 +62,12 @@ Intentional data issues were added to simulate real support scenarios, such as:
 3. Run the queries in `troubleshooting_queries.sql` to investigate each issue.
 4. Review `analysis.md` to understand the findings and recommended next steps.
 
+## Screen Shots 
+<img width="952" height="509" alt="image" src="https://github.com/user-attachments/assets/5c7455d9-8cd2-40fa-8587-9e2ee5f25bc3" />
+<img width="956" height="502" alt="image" src="https://github.com/user-attachments/assets/edada506-1e2b-4f0b-a8fd-29fb80d5b068" />
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/730949ed-0534-4fe8-8da8-adb68986aef1" />
+
+
+
+
 
